@@ -338,3 +338,8 @@ This project is licensed under the [Elastic License 2.0](LICENSE).
 ## 🙏 Acknowledgments
 
 Built with ❤️ for the MCP community. Thanks to all contributors and template creators!
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/data-everything-mcp-server-templates).
+
